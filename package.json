@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "Interactive single-page exam prep web app for IITM BS **Tools in Data Science (Sep 2026)** covering **Weeks 0–8**.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/23f2000974/tds-sep-2026-exam-prep.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/23f2000974/tds-sep-2026-exam-prep/issues"
+  },
+  "homepage": "https://github.com/23f2000974/tds-sep-2026-exam-prep#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
